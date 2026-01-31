@@ -1,0 +1,29 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+venv/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Output folders
+outputs/
+outputs/results/
+
+# Data and videos
+data/videos/
+data/images/test.jpg  # optionally ignore test images
+*.mp4
+*.avi
+
+# Model weights
+models/
+*.pt
+*.pth
+
+# System files
+.DS_Store
+*.swp
